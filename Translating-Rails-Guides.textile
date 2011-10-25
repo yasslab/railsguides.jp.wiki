@@ -12,7 +12,7 @@ Translation efforts we know about:
 * "Spanish":http://wiki.github.com/gramos/docrails
 * "Portuguese/Brazilian":http://github.com/mateusg/docrails_pt-BR/tree/master
 * "Polish":http://github.com/apohllo/docrails/tree/master
-* "French":http://github.com/josrozen/docrails/tree/master
+* "French":http://github.com/railsfrance/docrails
 * "German":http://github.com/TomK32/docrails/tree/de-DE
 * "Japanese":http://github.com/kwatch/docrails/tree/master/railties/guides/source/ja-JP/
 * "Simplified Chinese":http://github.com/oipn4e2/docrails
