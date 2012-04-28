@@ -16,7 +16,7 @@ Translation efforts we know about:
 * "German":http://github.com/TomK32/docrails/tree/de-DE
 * "Japanese":http://github.com/kwatch/docrails/tree/master/railties/guides/source/ja-JP/
 * "Simplified Chinese":http://github.com/oipn4e2/docrails
-* "Traditional Chinese":http://github.com/ihower/docrails
+* "Traditional Chinese":http://github.com/rubytaiwan/docrails
 * "Czech":https://github.com/rubyonrails-cz/docrails/tree/czech/railties/guides/source/cz/
 * "Russian":http://github.com/semaperepelitsa/docrails/tree/master/railties/guides/source/ru/
 * "Turkish":https://github.com/ujk/docrails/tree/master/railties/guides/source/tr-TR
