@@ -21,4 +21,4 @@ Translation efforts we know about:
 * "Russian":http://github.com/semaperepelitsa/docrails/tree/master/railties/guides/source/ru/
 * "Turkish":https://github.com/ujk/docrails/tree/master/railties/guides/source/tr-TR
 * "Korean":http://rubykr.github.com/rails_guides , "Repository":https://github.com/rubykr/docrails/tree/master/railties/guides/source/ko-KR (You can have a feedback from "korean ruby user group":http://groups.google.com/group/rubykr )
-* "Korean":http://rorlab.org/rails_guides/index.html, "Forked Guides":https://github.com/rorlab/docrails/tree/master/railties/guides/source/ko (by "ROR Lab.":http://rorlab.org/rails_guide/index.html "pending translation":http://rorlab.org/categories/3/posts served with in Korean language, )
+* "Korean":http://rorlab.org/rails_guides/index.html, "Forked Guides":https://github.com/rorlab/docrails/tree/master/railties/guides/source/ko (by "ROR Lab.":http://rorlab.org/rails_guides/index.html "pending translation":http://rorlab.org/categories/3/posts served with in Korean language, )
