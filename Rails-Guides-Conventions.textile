@@ -73,12 +73,14 @@ h1. HTML Generation
 
 Prerequisites: @erubis@ & @i18n@ gems 
 
-To generate all the guides just cd into the @railties@ directory and execute
+To generate all the guides just cd into the @guides@ directory and execute
 
 <pre>
   # generates the HTML of all guides
   bundle exec rake generate_guides
 </pre>
+
+This will generate all of the docs and store them in the @guides/output@ directory.
 
 To process @my_guide.textile@ and nothing else use the @ONLY@ environment variable:
 
