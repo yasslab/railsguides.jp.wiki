@@ -1,30 +1,18 @@
 h1. Introduction
 
+Rails 2.2 is just around the corner and one of the major new features is thread-safety of the Rails core. 
 
-Rails 2.2 is just around the corner and one of the major new features is thread-safety of the Rails core.
-<a href="http://m.onkey.org/2008/10/23/thread-safety-for-your-rails">Pratik Naik</a> and
-<a href="http://blog.headius.com/2008/08/qa-what-thread-safe-rails-means.html">Charles Nutter</a> have
-done a great job of explaining what this means and why you could benefit from it (or not).
-More technically speaking it's about the ability to handle multiple requests concurrently in a thread-safe manner
-(you could say Rails always has been thread-safe by enabling just one concurrent request per Ruby instance).
+"Pratik Naik":http://m.onkey.org/2008/10/23/thread-safety-for-your-rails and "Charles Nutter":http://blog.headius.com/2008/08/qa-what-thread-safe-rails-means.html have done a great job of explaining what this means and why you could benefit from it (or not).
 
-Any shared resource, which is not read-only, must be treated specially in a multi-threaded environment.
-What exactly are shared resources in the case of Rails? Luckily each request gets its own set of controller
-and view instances in Rails. So usually working with instance-related data (like @ variables) is already thread-safe
-(since one request always maps to one thread).
+More technically speaking it's about the ability to handle multiple requests concurrently in a thread-safe manner (you could say Rails always has been thread-safe by enabling just one concurrent request per Ruby instance).
 
-The situation is different with plugins and gems. They often provide some more sophisticated and lower-level functionality
-and for instance make heavy use of class variables.
+Any shared resource, which is not read-only, must be treated specially in a multi-threaded environment. What exactly are shared resources in the case of Rails? Luckily each request gets its own set of controller and view instances in Rails. So usually working with instance-related data (like @ variables) is already thread-safe (since one request always maps to one thread).
 
-So I've started looking at the code the plugins and gems, which I typically use for my projects,
-to see if they can be used with multi-threading turned on. One thing I found out is that
-it's easy to find a smoking gun and to flag code as being not thread-safe. But it's much harder to declare
-a gem to be safe. Actually you have to look thoroughly at all the code.
+The situation is different with plugins and gems. They often provide some more sophisticated and lower-level functionality and for instance make heavy use of class variables.
 
-So this is just a starting point. I've only searched for usage of class variables for now. Maybe we can establish this
-page to collect information about all sorts of plugins and gems and track the progress they make. Please contribute
-and help making the complete Rails eco-system threadsafe. Any corrections, reports about plugins or maybe ideas for a more
-systematic approach. Any sort of feedback welcome!
+So I've started looking at the code the plugins and gems, which I typically use for my projects, to see if they can be used with multi-threading turned on. One thing I found out is that it's easy to find a smoking gun and to flag code as being not thread-safe. But it's much harder to declare a gem to be safe. Actually you have to look thoroughly at all the code.
+
+So this is just a starting point. I've only searched for usage of class variables for now. Maybe we can establish this page to collect information about all sorts of plugins and gems and track the progress they make. Please contribute and help making the complete Rails eco-system threadsafe. Any corrections, reports about plugins or maybe ideas for a more systematic approach. Any sort of feedback welcome!
 
 
 h1. Plugins / Gems
@@ -95,8 +83,7 @@ Potentially not thread-safe.
 Not threadsafe: "this is not thread safe; a13g is not in any way guaranteed to be thread
 safe. It was not written with this in mind."
 
-Check out the <a href="http://groups.google.com/group/activemessaging-discuss/browse_thread/thread/6201dea25873315d">post</a>.
-
+Check out the "Threadsafety post":http://groups.google.com/group/activemessaging-discuss/browse_thread/thread/6201dea25873315d
 
 * mislav-will_paginate 2.3.6
 
