@@ -3,8 +3,8 @@ We are happy to have people volunteer to translate the Rails Guides into their o
 If you want to launch a translation, you should:
 
 * fork this project
-* add folders for your own language (for example, railties/guides/source/pt-BR and railties/guides/html/pt-BR for Brazilian Portuguese)
-* copy the source files from guides/source to your own language folder, and translate them
+* add folders for your own language (for example, _guides/source/pt-BR_ and _guides/html/pt-BR_ for Brazilian Portuguese)
+* copy the source files from _guides/source_ to your own language folder, and translate them
 * do NOT translate the HTML files, as they are automatically generated
 
 Translation efforts we know about:
