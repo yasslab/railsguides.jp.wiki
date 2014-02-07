@@ -1,24 +1,28 @@
-We are happy to have people volunteer to translate the Rails Guides into their own language.
+We are happy to have people volunteer to translate the Rails guides into their own language.
 
-If you want to launch a translation, you should:
+If you want to translate the Rails guides in your own language, follows these steps:
 
-* fork this project
-* add folders for your own language (for example, _guides/source/pt-BR_ and _guides/html/pt-BR_ for Brazilian Portuguese)
-* copy the source files from _guides/source_ to your own language folder, and translate them
-* do NOT translate the HTML files, as they are automatically generated
+* Fork this project (rails/docrails).
+* Add a source folder for your own language, for example: *guides/source/it-IT* for Italian.
+* Copy the contents of *guides/source* into your own language directory and translate them.
+* Do NOT translate the HTML files, as they are automatically generated.
 
-Translation efforts we know about:
+To generate the guides in HTML format cd into the *guides* direcotry then run (eg. for it-IT):
 
-* "Spanish":http://wiki.github.com/gramos/docrails
-* "Portuguese/Brazilian":http://github.com/mateusg/docrails_pt-BR/tree/master
-* "Polish":http://github.com/apohllo/docrails/tree/master
-* "French":http://github.com/railsfrance/docrails
-* "German":http://github.com/TomK32/docrails/tree/de-DE
-* "Japanese":http://github.com/kwatch/docrails/tree/master/railties/guides/source/ja-JP/
-* "Simplified Chinese":http://github.com/oipn4e2/docrails
-* "Traditional Chinese":http://github.com/rubytaiwan/docrails
-* "Czech":https://github.com/rubyonrails-cz/docrails/tree/czech/railties/guides/source/cz/
-* "Russian":http://github.com/semaperepelitsa/docrails/tree/master/railties/guides/source/ru/
-* "Turkish":https://github.com/ujk/docrails/tree/master/railties/guides/source/tr-TR
-* "Korean":http://rubykr.github.com/rails_guides - "Repository":https://github.com/rubykr/docrails/tree/master/railties/guides/source/ko-KR (You can solicit feedback from the "Korean Ruby user group":http://groups.google.com/group/rubykr)
-* "Korean":http://rorlab.org/rails_guides/index.html - "Repository forked":https://github.com/rorlab/docrails/tree/master/guides/source/ko by "ROR Lab.":http://rorlab.org ("pending translation":http://rorlab.org/categories/3/posts served in Korean language)
+    bundle install
+    bundle exec GUIDES_LANGUAGE=it-IT rake guides:generate:html
+
+This will generate the guides in an *output* directory.
+
+> **NOTE**: The instructions are for Rails > 4. The Redcarpet Gem doesn't work with JRUBY.
+
+Translation efforts we know about (various versions):
+
+* **Italian**: [https://github.com/rixlabs/docrails](https://github.com/rixlabs/docrails)
+* **Spanish**: [http://wiki.github.com/gramos/docrails](http://wiki.github.com/gramos/docrails)
+* **Polish**: [http://github.com/apohllo/docrails/tree/master](http://github.com/apohllo/docrails/tree/master)
+* **French** : [http://github.com/railsfrance/docrails](http://github.com/railsfrance/docrails)
+* **Czech** : [https://github.com/rubyonrails-cz/docrails/tree/czech](https://github.com/rubyonrails-cz/docrails/tree/czech)
+* **Turkish** : [https://github.com/ujk/docrails/tree/master](https://github.com/ujk/docrails/tree/master)
+* **Korean** : [https://github.com/rubykr/docrails/tree/master](https://github.com/rubykr/docrails/tree/master)
+
