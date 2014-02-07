@@ -4,7 +4,7 @@ If you want to launch a translation, you should:
 
 * fork this project
 * add folders for your own language (for example, railties/guides/source/pt-BR and railties/guides/html/pt-BR for Brazilian Portuguese)
-* copy the source files from railties/guides/source to your own language folder, and translate them
+* copy the source files from guides/source to your own language folder, and translate them
 * do NOT translate the HTML files, as they are automatically generated
 
 Translation efforts we know about:
