@@ -14,7 +14,7 @@ To generate the guides in HTML format cd into the *guides* direcotry then run (e
 
 This will generate the guides in an *output* directory.
 
-> **NOTE**: The instructions are for Rails > 4. The Redcarpet Gem doesn't work with JRUBY.
+**NOTE**: The instructions are for Rails > 4. The Redcarpet Gem doesn't work with JRUBY.
 
 Translation efforts we know about (various versions):
 
