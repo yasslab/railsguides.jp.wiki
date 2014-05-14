@@ -24,7 +24,7 @@ Translation efforts we know about (various versions):
 * **French** : [http://github.com/railsfrance/docrails](http://github.com/railsfrance/docrails)
 * **Czech** : [https://github.com/rubyonrails-cz/docrails/tree/czech](https://github.com/rubyonrails-cz/docrails/tree/czech)
 * **Turkish** : [https://github.com/ujk/docrails/tree/master](https://github.com/ujk/docrails/tree/master)
-* **Korean** : [https://github.com/rubykr/docrails/tree/master](https://github.com/rubykr/docrails/tree/master)
+* **Korean** : [https://github.com/rubykr/docrails/tree/master](https://github.com/rubykr/docrails/tree/master), [https://github.com/rorlab/docrails/tree/master](https://github.com/rorlab/docrails/tree/master)
 * **Simplified Chinese (Rails 3, deprecated)** : [https://github.com/ruby-china/rails-guides](https://github.com/ruby-china/rails-guides)
 * **Simplified Chinese (Rails 4)** : [https://github.com/docs-china/rails/](https://github.com/docs-china/rails/)
 * **Traditional Chinese (Edge Rails)** : [https://github.com/docrails-tw/guides](https://github.com/docrails-tw/guides)
