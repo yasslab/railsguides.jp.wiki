@@ -28,3 +28,4 @@ Translation efforts we know about (various versions):
 * **Simplified Chinese (Rails 3, deprecated)** : [https://github.com/ruby-china/rails-guides](https://github.com/ruby-china/rails-guides)
 * **Simplified Chinese (Rails 4)** : [https://github.com/docs-china/rails/](https://github.com/docs-china/rails/)
 * **Traditional Chinese (Edge Rails)** : [https://github.com/docrails-tw/guides](https://github.com/docrails-tw/guides)
+* **Russian** : [https://github.com/morsbox/rusrails](https://github.com/morsbox/rusrails)
