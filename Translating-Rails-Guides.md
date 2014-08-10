@@ -10,7 +10,7 @@ If you want to translate the Rails guides in your own language, follows these st
 To generate the guides in HTML format cd into the *guides* direcotry then run (eg. for it-IT):
 
     bundle install
-    bundle exec GUIDES_LANGUAGE=it-IT rake guides:generate:html
+    bundle exec rake guides:generate:html GUIDES_LANGUAGE=it-IT
 
 This will generate the guides in an *output* directory.
 
