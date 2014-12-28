@@ -1,5 +1,3 @@
-# Railsガイド Wiki
-
 翻訳や仕組みに関する情報をまとめています。
 
 ## GTT(Google Translator Toolkit)の使い方
