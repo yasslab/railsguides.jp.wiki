@@ -9,10 +9,11 @@ Railsチュートリアルの[Google Translator Toolkit (GTT) の使い方](http
 
 ### 2.1. GTTにアップロードする前に、文中の改行タグを削除する
 
-![GTT TIPS 000](https://dl.dropboxusercontent.com/u/2819285/gtt-tips_000.png)
+[![GTT TIPS 000](https://dl.dropboxusercontent.com/u/2819285/gtt-tips_000.png)](https://idobata.io/archives/organization/yasslab/room/railsguides/2014-12-21#message_6596238)
 
 文中に改行が入っていることで、完全一致するべき文章が完全一致しなくなり、差分翻訳が効率的に行えなくなるため。
 
+cf. [会話ログ - Idobata](https://idobata.io/archives/organization/yasslab/room/railsguides/2014-12-21#message_6596238)
 
 ### 2.2. 短い文の訳ではコンテキストに依存した翻訳をしない
 
