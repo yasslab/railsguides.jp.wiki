@@ -8,3 +8,4 @@ Please check the following pages:
 h1. Other
 
 * [[Translating Rails Guides]]
+* [[翻訳に関するTIPS]]
