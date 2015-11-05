@@ -2,7 +2,7 @@ We are happy to have people volunteer to translate the Rails guides into their o
 
 If you want to translate the Rails guides in your own language, follows these steps:
 
-* Fork this project (rails/docrails).
+* Fork this project (rails/rails).
 * Add a source folder for your own language, for example: *guides/source/it-IT* for Italian.
 * Copy the contents of *guides/source* into your own language directory and translate them.
 * Do NOT translate the HTML files, as they are automatically generated.
